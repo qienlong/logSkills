@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual envs (不提交,复用 horae/hermes_venv)
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.log
+/tmp/cls_output_*.txt
+/private/tmp/xh-log-lookup-route/
+
+# 凭证(不在仓库存储)
+.env
+.env.*
+!.env.example
+
+# MCP Server 运行时缓存
+server/logskills_log/__pycache__/
+server/logskills_log/lib/__pycache__/
+server/logskills_log/tools/__pycache__/
+
+# 测试缓存
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,31 @@
+{
+  "workspace_roots": [
+    "/Users/longxiaoqiang/IdeaProjects"
+  ],
+  "mappings": [
+    {"service_name": "h5-loan", "project": "H5LoanProject", "repo_path": "/Users/longxiaoqiang/IdeaProjects/H5LoanProject", "valid": true},
+    {"service_name": "zeusapi", "project": "zeus", "repo_path": "/Users/longxiaoqiang/IdeaProjects/zeus", "valid": true},
+    {"service_name": "weixin-h5api", "project": "weixin_h5api", "repo_path": "/Users/longxiaoqiang/IdeaProjects/weixin_h5api", "valid": true},
+    {"service_name": "channel", "project": "channel", "repo_path": "/Users/longxiaoqiang/IdeaProjects/channel", "valid": true},
+    {"service_name": "thor-app-gateway", "project": "thor", "repo_path": "/Users/longxiaoqiang/IdeaProjects/thor", "valid": true},
+    {"service_name": "thor-app-job", "project": "thor", "repo_path": "/Users/longxiaoqiang/IdeaProjects/thor", "valid": true},
+    {"service_name": "thor-app-web", "project": "thor", "repo_path": "/Users/longxiaoqiang/IdeaProjects/thor", "valid": true},
+    {"service_name": "zeus-platform-service", "project": "zeus-platform-service-impl", "repo_path": "/Users/longxiaoqiang/IdeaProjects/zeus-platform-service-impl", "valid": true},
+    {"service_name": "order", "project": "order", "repo_path": "/Users/longxiaoqiang/IdeaProjects/order", "valid": true},
+    {"service_name": "guide-order", "project": "guide-order", "repo_path": "/Users/longxiaoqiang/IdeaProjects/guide-order", "valid": true},
+    {"service_name": "guide-account", "project": "guide-account", "repo_path": "/Users/longxiaoqiang/IdeaProjects/guide-account", "valid": true},
+    {"service_name": "cif", "project": "cif", "repo_path": "/Users/longxiaoqiang/IdeaProjects/cif", "valid": true},
+    {"service_name": "boss-mgr-api", "project": "bossmgr", "repo_path": "/Users/longxiaoqiang/IdeaProjects/bossmgr", "valid": true},
+    {"service_name": "lanaya-api", "project": "lanaya-api", "repo_path": "/Users/longxiaoqiang/IdeaProjects/lanaya-api", "valid": true},
+    {"service_name": "lanaya-front", "project": "lanayafront", "repo_path": "/Users/longxiaoqiang/IdeaProjects/lanayafront", "valid": true},
+    {"service_name": "lanaya", "project": "lanaya", "repo_path": "/Users/longxiaoqiang/IdeaProjects/lanaya", "valid": true},
+    {"service_name": "lanaya-mgr-api", "project": "lanayamgr", "repo_path": "/Users/longxiaoqiang/IdeaProjects/lanayamgr", "valid": true},
+    {"service_name": "janus-web-mgt", "project": "janus", "repo_path": "/Users/longxiaoqiang/IdeaProjects/janus", "valid": true},
+    {"service_name": "janus-web-janus", "project": "janus", "repo_path": "/Users/longxiaoqiang/IdeaProjects/janus", "valid": true},
+    {"service_name": "janus-web-openapi", "project": "janus", "repo_path": "/Users/longxiaoqiang/IdeaProjects/janus", "valid": true},
+    {"service_name": "ops-webadmin", "project": "ops5.0-server", "repo_path": "/Users/longxiaoqiang/IdeaProjects/ops5.0-server", "valid": true},
+    {"service_name": "ops-api", "project": "ops5.0-server", "repo_path": "/Users/longxiaoqiang/IdeaProjects/ops5.0-server", "valid": true},
+    {"service_name": "ops-rest", "project": "ops5.0-server", "repo_path": "/Users/longxiaoqiang/IdeaProjects/ops5.0-server", "valid": true}
+  ],
+  "updated_at": "2026-08-13T00:00:00"
+}

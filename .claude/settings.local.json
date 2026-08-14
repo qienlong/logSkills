@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for p in thor guide-order guide-account zeus lanaya-api H5LoanProject weixin_h5api bossmgr zeus-platform-service-impl channel order lanayafront lanaya cif)",
+      "Bash(do if [ -d \"/Users/longxiaoqiang/IdeaProjects/$p\" ])",
+      "Bash(then echo \"EXISTS: $p\")",
+      "Bash(else echo \"MISSING: $p\")",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(python3:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(/Users/longxiaoqiang/PycharmProjects/horae/hermes_venv/bin/python3 -m pytest:*)",
+      "Bash(/Users/longxiaoqiang/PycharmProjects/horae/hermes_venv/bin/python3 server/logskills_log/server.py --help)",
+      "Bash(git -C /Users/longxiaoqiang/PycharmProjects/my-skills status --porcelain)",
+      "Bash(echo \"退出码: $?空输出=通过\\)\")",
+      "Bash(/Users/longxiaoqiang/PycharmProjects/horae/hermes_venv/bin/python3 /tmp/t028_validate.py)",
+      "Skill(speckit-analyze)",
+      "Bash(test:*)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh:*)",
+      "Bash(echo \"退出码: $?1=无 tracked 变更=PASS\\)\")",
+      "Bash(echo:*)",
+      "Bash(/Users/longxiaoqiang/PycharmProjects/horae/hermes_venv/bin/python3 -c \"\nimport urllib.request, ssl, json\nAPI_URL = ''https://datasight-1300455117.internal.clsconsole.tencent-cloud.com/api/cls?i=cls.SearchLog&uin=100034610027''\npayload = {''topic_id'':''f6748b3a-8ab8-4191-b848-cb90b1598901'',''query'':''serviceName:\"\"order\"\"'',''from'':0,''to'':1,''limit'':1}\nreq = urllib.request.Request\\(API_URL, data=json.dumps\\(payload\\).encode\\(\\), headers={''Content-Type'':''application/json'',''User-Agent'':''logskills-log/1.0''}, method=''POST''\\)\ntry:\n    with urllib.request.urlopen\\(req, timeout=10\\) as r:\n        print\\(''OK'', r.status\\)\nexcept Exception as e:\n    print\\(''ERR type:'', type\\(e\\).__name__\\)\n    print\\(''ERR reason:'', getattr\\(e, ''reason'', str\\(e\\)\\)\\)\n\")",
+      "Bash(/Users/longxiaoqiang/PycharmProjects/horae/hermes_venv/bin/python3:*)"
+    ]
+  }
+}
